@@ -26,7 +26,7 @@ maps: dict[str, MapDict] = {
         "pretty_name": "Route 0",
         "extra_actions": None,
         "poke_args": {
-            "pokes": ["bushy", "lil_nut", "radishon", "horny"],
+            "pokes": ["bushy", "lil_nut", "radishon", "horny", "rosi"],
             "minlvl": 30,
             "maxlvl": 60,
         },
@@ -118,7 +118,7 @@ maps: dict[str, MapDict] = {
         "song": "02 Underclocked (underunderclocked mix).mp3",
         "extra_actions": "playmap_7",
         "poke_args": {
-            "pokes": ["steini", "bato", "lilstone", "rollator", "gobost"],
+            "pokes": ["steini", "bato", "lilstone", "rollator", "gobost", "diamondos"],
             "minlvl": 200,
             "maxlvl": 260,
         },
@@ -131,7 +131,7 @@ maps: dict[str, MapDict] = {
         "extra_actions": None,
         "song": "xDeviruchi - Mysterious Dungeon.mp3",
         "poke_args": {
-            "pokes": ["gobost", "owol", "corcos_day", "corcos_night"],
+            "pokes": ["gobost", "owol", "corcos_day", "corcos_night", "bablbam"],
             "minlvl": 230,
             "maxlvl": 290,
         },
@@ -193,7 +193,7 @@ maps: dict[str, MapDict] = {
         "song": "xDeviruchi - Title Theme .mp3",
         "extra_actions": None,
         "poke_args": {
-            "pokes": ["voglo", "vogli", "owol", "rato"],
+            "pokes": ["voglo", "vogli", "owol", "rato", "pavous"],
             "minlvl": 300,
             "maxlvl": 480,
         },
@@ -268,7 +268,7 @@ maps: dict[str, MapDict] = {
         "song": "10 Arpanauts.mp3",
         "extra_actions": None,
         "poke_args": {
-            "pokes": ["poundi", "steini", "lilstone", "bato"],
+            "pokes": ["poundi", "steini", "lilstone", "bato", "cubl", "lindemon"],
             "minlvl": 540,
             "maxlvl": 640,
         },
@@ -433,7 +433,7 @@ maps: dict[str, MapDict] = {
         "song": "xDeviruchi - Minigame .mp3",
         "extra_actions": None,
         "poke_args": {
-            "pokes": ["mowcow", "voglo", "lil_nut", "megapois"],
+            "pokes": ["mowcow", "voglo", "lil_nut", "megapois", "peachade"],
             "minlvl": 900,
             "maxlvl": 1300,
         },
@@ -486,7 +486,7 @@ maps: dict[str, MapDict] = {
         "song": "xDeviruchi - Exploring The Unknown.mp3",
         "pretty_name": "Sunny Beach",
         "poke_args": {
-            "pokes": ["crabbat", "saugh", "würgos"],
+            "pokes": ["crabbat", "saugh", "würgos", "electrode"],
             "minlvl": 1400,
             "maxlvl": 1700,
         },
